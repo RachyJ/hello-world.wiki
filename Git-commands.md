@@ -6,6 +6,7 @@
 
 
 ***
+
 [cd into the root of your project]
 
 git init
