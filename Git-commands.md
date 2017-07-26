@@ -9,22 +9,22 @@
 
 [cd into the root of your project]
 
-git init
-ls -la
-git status
-git add .
-git status
-git commit -m "a useful commit message"
-git status
+* git init
+* ls -la
+* git status
+* git add .
+* git status
+* git commit -m "a useful commit message"
+* git status
 [change some files in your working area]
 
-git status
-git diff
-git commit -a -m "commit message. -a adds all files to the index"
-git status
+* git status
+* git diff
+* git commit -a -m "commit message. -a adds all files to the index"
+* git status
 [delete some files from your local working area]
 
-git status
-git add -u
-git commit -m "commit message. -u adds deleted files to the index"
-git status
+* git status
+* git add -u
+* git commit -m "commit message. -u adds deleted files to the index"
+* git status
