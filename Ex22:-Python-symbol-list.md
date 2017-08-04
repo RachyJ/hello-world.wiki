@@ -50,7 +50,7 @@ Next to each word or symbol, write its name and what it does. If you can’t fin
 * *: asterisk
 * %: percent
 * <: less than
-* >: greater than
+* />: greater than
 * <=: less-than-equal
-* >=: greater-than-equal
+* />=: greater-than-equal
 
