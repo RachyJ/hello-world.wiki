@@ -28,7 +28,7 @@ Next to each word or symbol, write its name and what it does. If you can’t fin
 * exists(): check if a file exists
 * raw_input(): get input using the keyboard
 * argv: argument variable; get inputs on the command line
-* truncate(): 
+* truncate(): trucate a file by the specified size
 * """ """: multiline string
 * q: quit
 * pandoc: check documentation
